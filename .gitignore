@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Audio
+*.ogg
+*.wav
+*.mp3
+
+# Logs
+*.log
+
+# OpenClaw
+.env
+credentials/
+secrets/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+tmp/
+temp/
